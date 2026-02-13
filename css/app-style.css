@@ -1,12 +1,114 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    list-style: none;
 }
 
 .resultado {
     display: none;
 }
 
-ul > span  {
+header{
+    display: flex;
+    margin-bottom: 10px;
     
+}
+
+button {
+    background: #aeeeb3;
+    background: radial-gradient(circle, rgba(174, 238, 179, 1) 0%, rgba(149, 233, 148, 1) 100%);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: rgb(0, 56, 22);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    
+}
+
+.btn-clear {
+    background: #cc0000;
+    background: linear-gradient(90deg, rgba(204, 0, 0, 1) 0%, rgba(255, 0, 0, 1) 50%, rgba(207, 0, 0, 1) 100%);
+}
+.btn-clear > span{
+    background: none;
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3);
+    grid-gap: 10px;
+    margin: 10px;
+
+}
+
+h1 {
+    color: white;
+    font-family: 'Inter';
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    padding-right: 3px;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #abe69c;
+    background: linear-gradient(90deg, rgba(171, 230, 156, 1) 0%, rgba(150, 224, 165, 1) 100%);
+}
+
+.card {
+    background: #74a177;
+    background: radial-gradient(circle, rgba(116, 161, 119, 1) 0%, rgba(120, 168, 119, 1) 100%);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px black;
+
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    font-family: "Inter";
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+label {
+    font-family: "Inter";
+    color: white;
+    font-weight: bold;
+}
+
+.resultado {
+    padding: 40px;
+    background: #74a177;
+    background: radial-gradient(circle, rgba(116, 161, 119, 1) 0%, rgba(120, 168, 119, 1) 100%);
+    margin-top: 20px;
+    border-radius: 20px;
+    border-left: 10px solid #aff0b4;
+    box-shadow: 0 10px 15px black;
+    font-family: "Inter";
+    color: white
+}
+
+span {
+    background-color: #abe69c;
+    color: #f7fff8;
+    font-weight: bold;
 }

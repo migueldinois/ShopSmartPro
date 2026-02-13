@@ -19,7 +19,7 @@ function calcularTotal() {
 
     //  Verificando se é numero para continuar
     if (isNaN(v1) || isNaN(v2)) {
-        alert('Preencha todos os campos')
+        mostrarErroPreencherCampos()
     }
     else {
 
@@ -51,7 +51,7 @@ function desconto() {
 
     //  Verificando se é numero para continuar
     if (isNaN(v1) || isNaN(v2)) {
-        alert('Preencha todos os campos')
+        mostrarErroPreencherCampos()
     }
     else {
 
@@ -81,7 +81,7 @@ function juros() {
 
 
     if (isNaN(v1) || isNaN(v2)) {
-        alert('Preencha todos os campos')
+        mostrarErroPreencherCampos()
     }
     else {
         resultado.style.display = 'flex'
@@ -107,7 +107,7 @@ function comissao(){
 
     //  Verificando se é numero para continuar
     if (isNaN(v1) || isNaN(v2)) {
-        alert('Preencha todos os campos')
+        mostrarErroPreencherCampos()
     }
     else {
 
@@ -133,7 +133,7 @@ function lucro(){
 
     //  Verificando se é numero para continuar
     if (isNaN(v1) || isNaN(v2)) {
-        alert('Preencha todos os campos')
+        mostrarErroPreencherCampos()
     }
     else {
 
@@ -156,4 +156,15 @@ function limpar(){
     resultado.style.display = 'none'
     input01.value = ''
     input02.value = ''
+}
+
+function mostrarErroPreencherCampos(){
+    resultado.style.display = 'flex'
+    resultado.innerHTML =
+        `
+        <ul>
+            <li><span>ATENÇÃO</span></li>
+            <li>Você deve preencher todos os campos!</li>
+        </ul>
+        `
 }
