@@ -60,10 +60,10 @@ function desconto() {
         resultado.innerHTML =
             `
             <ul>
-                <li><span>DESCONTO</span></li>
-                <li>Preço do produto: <span>R$${v1}</span> </li>
-                <li>Desconto de: <span>${v2}%</span> </li>       
-                <li>Total da compra: <span>R$${v1 - valorDesconto}</span> </li>
+                <li><span>Total da compra</span></li>
+                <li>O valor da compra é <span>R$${v1} </span> </li>
+                <li>Você recebeu um desconto de <span>${v2}%</span> </li>       
+                <li>Total com desconto: <span>R$${v1 - valorDesconto}</span> </li>
             </ul>
             `
 
@@ -89,10 +89,10 @@ function juros() {
         resultado.innerHTML =
             `
         <ul>
-            <li><span>JUROS</span></li>
-            <li>Preço do produto: <span>R$${v1}</span> </li>
-            <li>Taxa de Juros: <span>${acrescimo}%</span> </li>       
-            <li>Total com Juros: <span>R$${v1 + acrescimo}</span> </li>
+            <li><span>Total da compra</span></li>
+            <li>Você adquiriu um produto de <span>R$${v1}</span> </li>
+            <li>Você irá pagar a prazo, acréscimo de: <span>${acrescimo}%</span> </li>       
+            <li>Total com acréscimo: <span>R$${v1 + acrescimo}</span> </li>
         </ul>
         `
     }
@@ -117,10 +117,10 @@ function comissao(){
         resultado.innerHTML =
             `
             <ul>
-                <li><span>COMISSÃO</span></li>
-                <li>Preço do produto: <span>R$${v1}</span> </li>
+                <li><span>Sua comissão</span></li>
+                <li>Você vendeu um produto dê: <span>R$${v1}</span> </li>
                 <li>% da sua comissão: <span>${v2}%</span> </li>       
-                <li>Comissão pelo produto: <span>R$${valorComissao}</span> </li>
+                <li>Comissão final pelo produto: <span>R$${valorComissao}</span> </li>
             </ul>
             `
     }
@@ -143,7 +143,7 @@ function lucro(){
         resultado.innerHTML =
             `
             <ul>
-                <li><span>LUCRO</span></li>
+                <li><span>Lucro por venda</span></li>
                 <li>Preço de venda: <span>R$${v1}</span> </li>
                 <li>Custo do produto: <span>R$${v2}</span> </li>       
                 <li>Lucro final: <span>R$${valorLucro}</span> </li>
